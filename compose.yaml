@@ -1,0 +1,13 @@
+services:
+  development:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    working_dir: /src
+    volumes:
+      - .:/src
+      - type: bind
+        source: "${APPDATA}/Microsoft/UserSecrets/dotnet-MPC_DiscordBot-368042b0-ac44-4289-9960-a8cb64e5a565/secrets.json"
+        target: /root/.microsoft/usersecrets/dotnet-MPC_DiscordBot-368042b0-ac44-4289-9960-a8cb64e5a565/secrets.json
+        read_only: true
+    environment:
+      DOTNET_USE_POLLING_FILE_WATCHER: "1"
+    command: dotnet watch run
