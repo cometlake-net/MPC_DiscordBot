@@ -42,7 +42,7 @@ public sealed class MembershipModule(IConfiguration configuration, ILogger<Membe
             return;
         }
 
-        var welcomeMessage = $"{member.Mention}さん、MPCへようこそ！\nまず初めに\" <#{rulesChannelId}> \"を確認してね！";
+        var welcomeMessage = $"{member.Mention}さん、MPCへようこそ！\nまず初めに <#{rulesChannelId}> を確認してね！";
         // Discordの初回応答期限（3秒）を超えないよう、ロール変更のAPIを待つ前に応答する。
         // 応答の公開範囲は後から変えられないため、最初から公開し、結果は同じメッセージに反映する。
         await RespondAsync(
