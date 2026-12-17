@@ -4,6 +4,7 @@ MPCMAN_BOT_v2のリプレース想定で作ってみました。
 また、開発にあたって開発言語とライブラリをDiscord.py(Python)からDiscord.NET(.NET 10, C#)に移行しています。
 
 ## 使い方
+必要な権限はGuildsだけで大丈夫なはず、GuildMessagesもProgram.csで指定しているので、必要に応じて消してください。
 レポジトリをクローンして、`appsettings.json`と`.env`を用意したら`docker compose`してください。本番運用時は`compose.prod.yaml`を使ってね。
 ```
 # .env
